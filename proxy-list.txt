@@ -51,6 +51,7 @@ codeassist.google
 quantumai.google
 google.dev
 flowmusic.app
+playground.google
 
 # ===== Gemini Notebook / NotebookLM(.google 顶级域,不被 google.com 覆盖)=====
 notebooklm.google

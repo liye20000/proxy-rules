@@ -19,6 +19,9 @@ exact:api.vendor.example
 `accounts.google.com`。如果依赖位于共享基础设施，应加入精确主机，不要扩大到整个
 `apple.com` 或 `cloudflare.com`。
 
+Google Labs 的 `playground.google` 是独立的 `.google` 域名，不能被现有的
+`google.com` 或 `labs.google` 规则覆盖；加入时使用普通规则以覆盖其子域名。
+
 ## 服务级请求
 
 Codex 应优先查官方文档，并核对网页、登录、API、静态资源、文件和实时连接。广告、统计、

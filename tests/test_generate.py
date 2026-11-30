@@ -317,6 +317,7 @@ def test_repository_covers_required_openai_and_google_ai_domains():
         "quantumai.google",
         "google.dev",
         "flowmusic.app",
+        "playground.google",
         "notebooklm.google",
     } <= rules
 
